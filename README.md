@@ -13,6 +13,7 @@ Tableau 온라인판 초보자가 브라우저에서 데이터를 올리고, 기
 ## 로컬 확인
 
 브라우저에서 `index.html`을 열면 바로 확인할 수 있습니다. 별도 빌드 도구가 필요 없습니다.
+https://prod-kr-a.online.tableau.com/t/waterfirst-14b049a4a3/authoring/_0/sheet6#1
 
 ## GitHub Pages 배포
 
