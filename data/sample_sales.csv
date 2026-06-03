@@ -1,0 +1,35 @@
+Order ID,Order Date,Region,Segment,Category,Sub-Category,Product,Sales,Profit,Discount,Quantity
+K-1001,2025-01-04,Seoul,Consumer,Technology,Phones,Smartphone Basic,720000,118000,0.05,2
+K-1002,2025-01-07,Busan,Corporate,Furniture,Chairs,Ergo Chair A,380000,42000,0.10,1
+K-1003,2025-01-12,Incheon,Consumer,Office Supplies,Paper,Copy Paper Box,56000,12000,0.00,4
+K-1004,2025-01-18,Daegu,Home Office,Technology,Accessories,Wireless Mouse,89000,18000,0.03,3
+K-1005,2025-02-03,Daejeon,Consumer,Furniture,Tables,Meeting Table S,540000,-22000,0.20,1
+K-1006,2025-02-09,Seoul,Corporate,Office Supplies,Binders,Binder Pack,43000,9000,0.00,5
+K-1007,2025-02-14,Gwangju,Consumer,Technology,Phones,Smartphone Pro,1280000,210000,0.08,2
+K-1008,2025-02-21,Busan,Home Office,Office Supplies,Storage,Desk Organizer,76000,16000,0.02,2
+K-1009,2025-03-02,Ulsan,Corporate,Furniture,Bookcases,Bookcase M,470000,35000,0.12,1
+K-1010,2025-03-06,Seoul,Consumer,Technology,Copiers,Office Copier,2100000,420000,0.05,1
+K-1011,2025-03-11,Incheon,Corporate,Office Supplies,Labels,Shipping Label,24000,6000,0.00,6
+K-1012,2025-03-23,Daegu,Consumer,Furniture,Chairs,Task Chair B,290000,31000,0.10,1
+K-1013,2025-04-05,Daejeon,Home Office,Technology,Accessories,USB Hub,64000,13000,0.00,4
+K-1014,2025-04-13,Gwangju,Corporate,Office Supplies,Appliances,Desk Lamp,94000,17000,0.04,2
+K-1015,2025-04-26,Seoul,Consumer,Furniture,Tables,Standing Desk,860000,52000,0.18,1
+K-1016,2025-05-04,Busan,Consumer,Technology,Phones,Smartphone Basic,360000,56000,0.05,1
+K-1017,2025-05-17,Ulsan,Corporate,Office Supplies,Paper,Copy Paper Box,84000,19000,0.00,6
+K-1018,2025-05-28,Incheon,Home Office,Furniture,Furnishings,Desk Mat,45000,11000,0.02,3
+K-1019,2025-06-03,Daegu,Consumer,Technology,Accessories,Keyboard,126000,26000,0.06,2
+K-1020,2025-06-12,Daejeon,Corporate,Furniture,Chairs,Ergo Chair A,760000,82000,0.10,2
+K-1021,2025-06-24,Gwangju,Consumer,Office Supplies,Binders,Binder Pack,62000,13000,0.00,7
+K-1022,2025-07-02,Seoul,Home Office,Technology,Copiers,Office Copier,1960000,360000,0.08,1
+K-1023,2025-07-16,Busan,Corporate,Furniture,Bookcases,Bookcase L,620000,48000,0.15,1
+K-1024,2025-07-29,Ulsan,Consumer,Office Supplies,Storage,Filing Box,98000,21000,0.01,4
+K-1025,2025-08-08,Incheon,Corporate,Technology,Accessories,Wireless Mouse,178000,34000,0.03,6
+K-1026,2025-08-19,Daegu,Home Office,Furniture,Tables,Meeting Table S,520000,-30000,0.25,1
+K-1027,2025-09-01,Daejeon,Consumer,Office Supplies,Appliances,Desk Fan,118000,22000,0.04,2
+K-1028,2025-09-14,Gwangju,Corporate,Technology,Phones,Smartphone Pro,640000,98000,0.12,1
+K-1029,2025-10-05,Seoul,Consumer,Office Supplies,Labels,Shipping Label,32000,7000,0.00,8
+K-1030,2025-10-17,Busan,Home Office,Furniture,Furnishings,Desk Mat,60000,15000,0.02,4
+K-1031,2025-11-06,Ulsan,Corporate,Technology,Accessories,Keyboard,189000,39000,0.06,3
+K-1032,2025-11-22,Incheon,Consumer,Furniture,Chairs,Task Chair B,580000,66000,0.10,2
+K-1033,2025-12-04,Daegu,Corporate,Office Supplies,Storage,Desk Organizer,152000,33000,0.02,4
+K-1034,2025-12-18,Daejeon,Consumer,Technology,Copiers,Office Copier,2240000,470000,0.04,1
