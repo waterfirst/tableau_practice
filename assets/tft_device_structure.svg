@@ -1,0 +1,121 @@
+<svg viewBox="0 0 1000 550" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font-size: 20px; font-weight: bold; }
+      .label { font-size: 13px; font-weight: bold; }
+      .desc { font-size: 11px; }
+      .material-label { font-size: 12px; font-weight: bold; fill: #666; }
+    </style>
+  </defs>
+
+  <!-- Main Title -->
+  <text x="500" y="30" text-anchor="middle" class="title">TFT (Thin Film Transistor) TOP GATE Cross-Section for OLED Display</text>
+
+  <!-- ============ OXIDE NMOS (Left) ============ -->
+  <g>
+    <rect x="30" y="60" width="420" height="470" rx="8" fill="#f5f5f5" stroke="#ff9800" stroke-width="2"/>
+    
+    <!-- Device label -->
+    <text x="240" y="95" text-anchor="middle" class="title" fill="#ff9800">OXIDE NMOS</text>
+    <text x="240" y="115" text-anchor="middle" class="desc" fill="#666">(Back Channel Etch)</text>
+
+    <!-- Cross-section structure (scaled) -->
+    <!-- Substrate -->
+    <rect x="80" y="450" width="320" height="40" fill="#e8e8e8" stroke="#333" stroke-width="1.5"/>
+    <text x="90" y="473" class="desc">Substrate (Glass)</text>
+
+    <!-- Buffer layer -->
+    <rect x="80" y="420" width="320" height="30" fill="#fff9c4" stroke="#fbc02d" stroke-width="1.5"/>
+    <text x="90" y="438" class="desc">Buffer Layer</text>
+
+    <!-- Semiconductor (OXIDE) - Channel -->
+    <rect x="100" y="310" width="280" height="110" fill="#ffe0b2" stroke="#ff9800" stroke-width="2"/>
+    <text x="240" y="370" text-anchor="middle" class="label" fill="#ff5722">OXIDE</text>
+    <text x="240" y="385" text-anchor="middle" class="desc" fill="#d84315">Amorphous or Polycrystalline</text>
+
+    <!-- Gate Insulator (SiO2) - TOP -->
+    <rect x="100" y="280" width="280" height="30" fill="#e1f5fe" stroke="#0277bd" stroke-width="1.5"/>
+    <text x="240" y="300" text-anchor="middle" class="desc">Gate Insulator (SiO₂)</text>
+
+    <!-- Gate Metal - TOP -->
+    <rect x="110" y="250" width="260" height="30" fill="#b0bec5" stroke="#455a64" stroke-width="2"/>
+    <text x="240" y="270" text-anchor="middle" class="label" fill="#1c1c1c">Gate (Mo or W)</text>
+    
+    <!-- Gate connection -->
+    <line x1="240" y1="250" x2="240" y2="225" stroke="#455a64" stroke-width="2"/>
+    <circle cx="240" cy="220" r="4" fill="#455a64" stroke="#333" stroke-width="1"/>
+    <text x="260" y="225" class="desc">G</text>
+
+    <!-- Source contact (left) -->
+    <rect x="90" y="320" width="15" height="80" fill="#90caf9" stroke="#1565c0" stroke-width="1.5"/>
+    <line x1="75" y1="360" x2="60" y2="360" stroke="#1565c0" stroke-width="2"/>
+    <circle cx="55" cy="360" r="4" fill="#1565c0" stroke="#333" stroke-width="1"/>
+    <text x="50" y="375" class="desc">S</text>
+
+    <!-- Drain contact (right) -->
+    <rect x="395" y="320" width="15" height="80" fill="#ef5350" stroke="#c62828" stroke-width="1.5"/>
+    <line x1="415" y1="360" x2="430" y2="360" stroke="#c62828" stroke-width="2"/>
+    <circle cx="435" cy="360" r="4" fill="#c62828" stroke="#333" stroke-width="1"/>
+    <text x="435" y="375" class="desc">D</text>
+
+    <!-- Characteristics box -->
+    <rect x="60" y="500" width="360" height="20" fill="#fff9c4" stroke="#fbc02d" stroke-width="1"/>
+    <text x="65" y="514" class="desc">Vth: +0.3~+0.5V | Ion/Ioff: ~10⁷ | Used for switching</text>
+  </g>
+
+  <!-- ============ LTPS PMOS (Right) ============ -->
+  <g>
+    <rect x="480" y="60" width="420" height="470" rx="8" fill="#f5f5f5" stroke="#2196f3" stroke-width="2"/>
+    
+    <!-- Device label -->
+    <text x="690" y="95" text-anchor="middle" class="title" fill="#2196f3">LTPS PMOS</text>
+    <text x="690" y="115" text-anchor="middle" class="desc" fill="#666">(Etch-Stop)</text>
+
+    <!-- Cross-section structure (scaled) -->
+    <!-- Substrate -->
+    <rect x="530" y="450" width="320" height="40" fill="#e8e8e8" stroke="#333" stroke-width="1.5"/>
+    <text x="540" y="473" class="desc">Substrate (Glass)</text>
+
+    <!-- Buffer layer -->
+    <rect x="530" y="420" width="320" height="30" fill="#c8e6c9" stroke="#43a047" stroke-width="1.5"/>
+    <text x="540" y="438" class="desc">Buffer Layer</text>
+
+    <!-- Semiconductor (LTPS) - Channel -->
+    <rect x="550" y="310" width="280" height="110" fill="#a5d6a7" stroke="#2e7d32" stroke-width="2"/>
+    <text x="690" y="370" text-anchor="middle" class="label" fill="#1b5e20">LTPS</text>
+    <text x="690" y="385" text-anchor="middle" class="desc" fill="#1b5e20">Low-Temperature Polycrystalline Si</text>
+
+    <!-- Gate Insulator (SiO2) - TOP -->
+    <rect x="550" y="280" width="280" height="30" fill="#e1f5fe" stroke="#0277bd" stroke-width="1.5"/>
+    <text x="690" y="300" text-anchor="middle" class="desc">Gate Insulator (SiO₂)</text>
+
+    <!-- Gate Metal - TOP -->
+    <rect x="560" y="250" width="260" height="30" fill="#b0bec5" stroke="#455a64" stroke-width="2"/>
+    <text x="690" y="270" text-anchor="middle" class="label" fill="#1c1c1c">Gate (Mo or W)</text>
+    
+    <!-- Gate connection -->
+    <line x1="690" y1="250" x2="690" y2="225" stroke="#455a64" stroke-width="2"/>
+    <circle cx="690" cy="220" r="4" fill="#455a64" stroke="#333" stroke-width="1"/>
+    <text x="710" y="225" class="desc">G</text>
+
+    <!-- Source contact (left) -->
+    <rect x="540" y="320" width="15" height="80" fill="#ffb74d" stroke="#e65100" stroke-width="1.5"/>
+    <line x1="525" y1="360" x2="510" y2="360" stroke="#e65100" stroke-width="2"/>
+    <circle cx="505" cy="360" r="4" fill="#e65100" stroke="#333" stroke-width="1"/>
+    <text x="500" y="375" class="desc">S</text>
+
+    <!-- Drain contact (right) -->
+    <rect x="845" y="320" width="15" height="80" fill="#64b5f6" stroke="#1565c0" stroke-width="1.5"/>
+    <line x1="865" y1="360" x2="880" y2="360" stroke="#1565c0" stroke-width="2"/>
+    <circle cx="885" cy="360" r="4" fill="#1565c0" stroke="#333" stroke-width="1"/>
+    <text x="885" y="375" class="desc">D</text>
+
+    <!-- Characteristics box -->
+    <rect x="510" y="500" width="360" height="20" fill="#c8e6c9" stroke="#43a047" stroke-width="1"/>
+    <text x="515" y="514" class="desc">Vth: -0.8~-1.2V | Ion/Ioff: ~10⁸ | Display Driver</text>
+  </g>
+
+  <!-- Legend/Notes -->
+  <rect x="30" y="540" width="940" height="10" fill="none"/>
+  <text x="35" y="552" class="desc" fill="#666">Application: OLED Display Driving | Gate: TOP gate | Channel Control: Oxide (NMOS, Switching) + LTPS (PMOS, Driving)</text>
+</svg>
